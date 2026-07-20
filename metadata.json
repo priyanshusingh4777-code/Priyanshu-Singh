@@ -1,0 +1,6 @@
+{
+  "name": "BikeMod AI",
+  "description": "Design your dream motorcycle with AI. Upload your bike's photo, auto-detect its model, apply premium presets or custom prompts, generate detailed cost breakdowns, and locate nearby custom modification shops.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
